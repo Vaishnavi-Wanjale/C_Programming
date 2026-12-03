@@ -1,0 +1,24 @@
+
+import java.util.*;
+
+class program444 {
+
+    public static void main(String[] args) {
+
+        HashMap<Integer, String> hobj = new HashMap<Integer, String>();
+
+        hobj.put(11, "Amit");
+        hobj.put(12, "Sagar");
+        hobj.put(13, "Rohit");
+        hobj.put(14, "Pooja");
+
+        System.out.println(hobj);
+        System.out.println(hobj.get(13));
+
+    }
+}
+
+
+/*
+ Duplicate Value is allowed pn juni value override hote
+ */

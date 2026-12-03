@@ -1,0 +1,37 @@
+
+import java.util.Scanner;
+
+class program344 {
+
+    public static void main(String A[]) {
+        Scanner scanner = null;
+
+        scanner = new Scanner(System.in);
+
+        int iCnt = 0, iSize = 0;
+        int ptr[] = null;
+
+        System.out.println("Enter how many elements you want : ");
+        iSize = scanner.nextInt();
+
+        //Step 1 : Allocate the memory
+        ptr = new int[iSize];
+
+        //Step 2 : Use the memory
+        System.out.println("Enter the elements : ");
+        for (iCnt = 0; iCnt < ptr.length; iCnt++) {
+            ptr[iCnt] = scanner.nextInt();
+        }
+
+        System.out.println("Elements of array are : ");
+        for (iCnt = 0; iCnt < ptr.length; iCnt++) {
+            System.out.println(ptr[iCnt]);
+        }
+
+        //Step 3 : Deallocate the memory by gc automatic
+        scanner = null;
+        ptr = null;
+
+        System.gc(); //request pathvali aahe JVM la for garbage collection
+    }
+}

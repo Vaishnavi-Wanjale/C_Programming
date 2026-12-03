@@ -1,0 +1,31 @@
+
+import java.util.*;
+
+class program432 {
+
+    public static void main(String[] args) {
+        Queue<Integer> qobj = new LinkedList<Integer>();
+        //Internally treated as linkedlist(doubly linked list)
+
+        qobj.add(11);
+        qobj.add(21);
+        qobj.add(51);
+
+        System.out.println(qobj); // 11 21 51
+
+        System.out.println(qobj.remove()); //11
+
+        System.out.println(qobj); //21 51
+
+        System.out.println(qobj.size()); //2
+
+        System.out.println(qobj.isEmpty()); //false
+
+        System.out.println(qobj.peek()); // 21 only display krto
+
+        System.out.println(qobj); //21 51
+
+        qobj.clear();
+
+    }
+}

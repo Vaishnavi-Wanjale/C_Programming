@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int strlenX(char *str) // or str[]
+{
+  int iCount = 0;
+
+  while (*str != '\0')
+  {
+    iCount++;
+    str++;
+  }
+
+  return iCount;
+}
+
+int main()
+{
+  int iRet = 0;
+  char Arr[100] = {'\0'};
+
+  printf("Enter String : \n");
+  scanf("%[^'\n']s", Arr);
+
+  iRet = strlen(Arr);
+
+  printf("Length of string is : %d\n", iRet);
+
+  return EXIT_SUCCESS;
+}
